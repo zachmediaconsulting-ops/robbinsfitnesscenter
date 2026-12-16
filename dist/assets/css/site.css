@@ -1,0 +1,240 @@
+/* Robbins Loft Fitness — static rebuild. One stylesheet, no framework. */
+@font-face{font-family:'Lato';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/lato-400.woff2) format('woff2')}
+@font-face{font-family:'Lato';font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/lato-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Lato';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/lato-700.woff2) format('woff2')}
+@font-face{font-family:'Lato';font-style:italic;font-weight:700;font-display:swap;src:url(../fonts/lato-700-italic.woff2) format('woff2')}
+@font-face{font-family:'Lato';font-style:normal;font-weight:900;font-display:swap;src:url(../fonts/lato-900.woff2) format('woff2')}
+@font-face{font-family:'Prata';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/prata-400.woff2) format('woff2')}
+
+:root{
+  --black:#000;--white:#fff;--grey-1:#f4f4f4;--grey-2:#f7f7f7;--grey-3:#e8e8e8;
+  --font-body:'Lato',Helvetica,Arial,Lucida,sans-serif;
+  --font-head:'Prata',Georgia,"Times New Roman",serif;
+  --header-h:98px;--radius:10px;
+  --row-w:80%;--row-max:1080px;
+  --sec-pad:4%;--row-pad:2%;
+  --mod-gap:1.5%;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header-h)}
+body{margin:0;font-family:var(--font-body);font-size:17px;line-height:2.3em;color:var(--black);background:#fff;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+p{margin:0;padding-bottom:1em}
+p:last-child{padding-bottom:0}
+h1,h2,h3{font-family:var(--font-head);font-weight:700;letter-spacing:1px;line-height:1.8em;margin:0;padding-bottom:10px;color:var(--black)}
+h1{font-size:27px}h2{font-size:23px}h3{font-size:19px}
+.center{text-align:center}
+.visually-hidden,.field label{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:-9999px;top:0;z-index:100000;background:#fff;color:#000;padding:10px 16px}
+.skip-link:focus{left:10px;top:10px}
+
+/* ---------- Header ---------- */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:9999;background:var(--black);height:var(--header-h);box-shadow:0 1px 0 rgba(0,0,0,.1)}
+.site-header .container{height:100%;padding:0 32px 0 30px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;height:100%}
+.logo img{height:69px;width:auto;max-width:50vw}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex}
+.main-nav li{padding-right:22px;line-height:1}
+.main-nav li:last-child{padding-right:0}
+.main-nav a{display:block;color:var(--white);font-size:15px;text-transform:uppercase;letter-spacing:1px;padding:8px 0;transition:opacity .4s ease-in-out}
+.main-nav a:hover{opacity:.7}
+.menu-toggle{display:none;background:none;border:0;padding:0;cursor:pointer;color:#fff;width:58px;height:58px}
+.menu-toggle svg{width:44px;height:44px;margin:auto}
+.menu-toggle .i-close{display:none}
+.nav-open .menu-toggle .i-open{display:none}
+.nav-open .menu-toggle .i-close{display:block}
+.page{padding-top:var(--header-h)}
+
+/* ---------- Layout primitives ---------- */
+.sec{position:relative;background:#fff;background-position:50%;background-size:cover;padding:var(--sec-pad) 0}
+.row{width:var(--row-w);max-width:var(--row-max);margin:0 auto;padding:var(--row-pad) 0;position:relative}
+.row-80{width:80%;max-width:2560px}
+.row-90{width:90%;max-width:2560px}
+.row-60{width:60%;max-width:2560px}
+.row-50{width:50%;max-width:2560px}
+.col{position:relative;min-width:0}
+.rates-pair,.contact-cols,.intro-card{display:flex;gap:0 3%}
+.col-half{width:48.5%}
+.col-third{width:31.3333%}
+.show-phone,.show-tablet-down{display:none}
+.btn-wrap{text-align:center}
+.btn{display:inline-block;font-family:var(--font-body);font-weight:700;line-height:1.7em;padding:.3em 60px;border-radius:var(--radius);border:0;cursor:pointer;transition:all .3s ease}
+.btn-black{background:var(--black);color:var(--white)}
+.btn-white{background:var(--white);color:var(--black)}
+.btn-xl{font-size:41px}
+.has-divider::before{content:"";position:absolute;left:0;right:0;top:0;height:40px;z-index:1;pointer-events:none;background-size:100% 40px;background-repeat:no-repeat;transform:scale(1,-1)}
+.divider-black::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 140' preserveAspectRatio='none'%3E%3Cpath fill='%23000' d='M1280 140V0S993.46 140 640 139 0 0 0 0v140z'/%3E%3C/svg%3E")}
+.divider-white::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 140' preserveAspectRatio='none'%3E%3Cpath fill='%23fff' d='M1280 140V0S993.46 140 640 139 0 0 0 0v140z'/%3E%3C/svg%3E")}
+.has-divider .row{z-index:5}
+
+/* Reveal: content is visible without JS; JS adds .js to <html> before paint */
+.js .reveal{opacity:0;transition:opacity 1s ease}
+.js .reveal.in{opacity:1}
+
+/* ---------- Home: hero ---------- */
+.hero-signup{background-image:url(../img/robbins-fitness-center-owosso-mi-hero.webp);background-color:rgba(0,0,0,.04);padding:186px 0 96px}
+.hero-signup .row{padding:0}
+.signup-title{width:70%;margin:0 auto}
+.hero-steps{margin-top:6px;text-shadow:0 0 .44em #000}
+.hero-steps h3,.hero-steps .h3-like{color:#fff;text-align:center}
+.hero-steps .h3-like{font-family:var(--font-head);font-weight:700;letter-spacing:1px;line-height:1.8em;font-size:16px;padding-bottom:10px}
+.hero-signup .btn-wrap{margin:30px 0 40px}
+.hero-signup-mobile{background-image:url(../img/robbins-fitness-center-owosso-mi-hero-800.webp)}
+.hero-signup-mobile .btn-wrap{margin:30px 0 40px}
+
+/* ---------- Home: welcome + intro ---------- */
+.welcome{background:var(--grey-1);padding:17px 0 0}
+.welcome .row{padding-bottom:24px}
+.welcome h1{font-size:32px;text-align:center;margin-bottom:9px}
+.about-intro{padding:42px 52px 0 0;margin-top:9px}
+.intro-card{width:90%;max-width:2560px;background:#fff;border-radius:var(--radius);overflow:hidden;align-items:center}
+.intro-text h2{font-size:28px;line-height:1.7em}
+.video{position:relative;padding-top:56.25%;border-radius:var(--radius);overflow:hidden;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.contact-block{padding-top:38px}
+.contact-block>*+*{margin-top:16px}
+.contact-title{font-size:24px;text-align:center}
+.hours{width:48%;margin:34px auto 22px!important;background:var(--grey-2);border-radius:var(--radius);padding:32px 30px 37px;line-height:1em;text-align:center}
+.hours h3{line-height:1.8em}
+.big-phone{font-size:62px;font-weight:600;text-align:center;margin-top:0!important}
+
+/* ---------- Home: rates ---------- */
+.rates{background:var(--black);padding:37px 0 90px;margin-top:41px}
+.rates>.row:first-child{padding-top:32px;margin-top:20px}
+.rates h2{font-size:28px;color:#fff;line-height:2em;text-align:center}
+.rates-pair,.rates .row-50{padding-top:0}
+.rate-card{border:1px solid #fff;border-radius:var(--radius);overflow:hidden;padding-bottom:20px;color:#fff;text-align:center}
+.rate-name{font-size:32px;background:#fff;color:#000;padding:20px 0 16px;margin-bottom:45px}
+.rate-price{font-size:100px;color:#fff;padding:0 20px;margin-bottom:-20px;line-height:1.8em}
+.rate-price .per{font-size:32px}
+.rate-price .per span{font-size:24px}
+.rate-price-note{margin-bottom:-80px}
+.rate-note{padding:0 20px;margin-bottom:29px}
+.rate-desc{padding:0 20px;margin-bottom:29px}
+.rate-tag,.rate-tag-inline{font-size:24px}
+.rate-divider{width:90%;margin:0 auto;border:0;border-top:1px solid #fff;height:23px}
+.rate-list{font-size:24px;line-height:2em;margin-top:-10px;padding:0 0 0;margin-bottom:29px}
+.rate-plus{font-size:24px}
+.rate-card .btn-wrap{margin:40px 0}
+.rate-card .btn{font-size:28px}
+.rates-asof{color:#fff;text-align:center;padding-left:20px;padding-right:20px}
+
+/* ---------- Home: gallery ---------- */
+.gallery{padding-top:56px}
+.gallery>.row:first-child{padding-top:43px}
+.gallery h2{font-size:28px;line-height:1.7em;text-align:center}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);column-gap:3.4%;row-gap:54px;padding-top:27px;padding-bottom:27px}
+.gallery-grid img{width:100%;aspect-ratio:1024/683;object-fit:cover}
+.contact-block-2{padding-top:27px}
+.contact-block-2 .big-phone{margin-top:16px!important}
+
+/* ---------- Home: 3D tour ---------- */
+.tour{background-image:url(../img/robbins-3d-virtual-tour-background.webp);background-color:var(--grey-1);padding:74px 0 282px}
+.tour .row{padding-top:106px;color:#fff;text-align:center}
+.tour h2{font-size:28px;line-height:1.7em;color:#fff}
+.tour-link{display:block;width:37%;margin:16px auto 0}
+
+/* ---------- Home: contact footer section ---------- */
+.site-contact{background:var(--black);color:#fff;padding:46px 0 1px}
+.contact-logo{width:280px}
+.contact-info h3{font-size:16px;color:#fff}
+.contact-info>*+*{margin-top:19px}
+.map iframe{display:block;height:292px}
+.credits{padding-top:7px;text-align:center}
+.site-contact .credits p{padding-bottom:1em}
+
+/* ---------- Tell a friend ---------- */
+.taf-hero{background-image:linear-gradient(180deg,rgba(0,0,0,.69) 0%,rgba(0,0,0,.66) 100%),url(../img/robbins-fitness-center-owosso-mi-hero.webp);padding:40px 0 49px;text-align:center}
+.taf-hero .row{padding-left:0;padding-right:0}
+.taf-hero h2{font-size:60px;text-transform:uppercase;line-height:1.7em;color:#fff}
+.taf-hero h3{font-family:var(--font-body);font-size:28px;color:#fff}
+.taf-form-sec{background:var(--grey-3);padding:70px 0 96px}
+.taf-form{max-width:70%;margin:0 auto}
+.taf-form h1{font-weight:400;font-size:27px;padding-bottom:10px;line-height:1.8em}
+.site-form{display:flex;flex-wrap:wrap;justify-content:space-between}
+.field{position:relative;width:100%;margin:0 0 3%;padding:0}
+.field.half{width:48.5%}
+.field input{width:100%;font-family:var(--font-body);font-size:24px;line-height:normal;color:#4e4e4e;background:#fff;border:0;border-radius:var(--radius);padding:16px;outline:none}
+.field input::placeholder{color:#777;opacity:1}
+.field input:focus{box-shadow:0 0 0 2px #000}
+.field input.invalid{box-shadow:0 0 0 2px #e74c3c}
+.form-submit{width:100%;text-align:center}
+.btn-form{font-size:32px;padding:5px 80px;margin-top:40px;line-height:1.7em}
+.form-message{text-align:center;font-weight:700}
+.form-message:empty{display:none}
+.form-message.error{color:#c0392b}
+.hp{position:absolute!important;left:-9999px}
+.taf-form-sec .btn-wrap{margin:40px 0}
+.btn-home{font-size:28px;font-weight:900}
+
+/* ---------- Footer bar ---------- */
+.footer-bottom{background:var(--black);padding:15px 0 5px}
+
+/* ---------- Wide desktop ---------- */
+@media (min-width:1350px){.row{padding:27px 0}.hero-signup .row{padding:0}.welcome .row{padding:27px 0 24px}.rates-pair,.rates .row-50{padding-top:0}}
+
+/* ---------- Tablet & down (≤980px) ---------- */
+@media (max-width:980px){
+  :root{--sec-pad:50px;--header-h:105px}
+  .row,.row-80,.row-90,.row-60,.row-50,.intro-card{width:94%!important}
+  .row{padding:30px 0}
+  .site-header .container{padding:0 12px 0 15px}
+  .logo img{height:57px}
+  .menu-toggle{display:flex;align-items:center;justify-content:center}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:rgba(0,0,0,.9);min-height:70vh;padding:50px 5% 5%;display:none}
+  .nav-open .main-nav{display:block}
+  .main-nav ul{flex-direction:column}
+  .main-nav li{padding:0;text-align:center;line-height:2em}
+  .main-nav a{font-size:18px;padding:20px;letter-spacing:1px}
+  .rates-pair,.contact-cols,.intro-card{flex-direction:column}
+  .col-half,.col-third{width:100%}
+  .col-half+.col-half,.col-third+.col-third{margin-top:30px}
+  .hide-tablet-down{display:none}
+  .show-tablet-down{display:block}
+  .signup-title{width:56%}
+  .hero-steps{margin-top:36px}
+  .contact-block>*+*{margin-top:30px}
+  .gallery-grid{grid-template-columns:1fr;row-gap:30px;padding:30px 0}
+  .contact-cols .col-third+.col-third{margin-top:30px}
+}
+
+/* ---------- Phone (≤767px) ---------- */
+@media (max-width:767px){
+  .hide-phone{display:none}
+  .show-phone{display:block}
+  .hero-signup{background-image:none;background-color:#000;padding:40px 0 0}
+  .signup-title{width:100%}
+  .hero-steps{margin-top:20px}
+  .hero-steps h3{font-size:16px}
+  .hero-signup .row{padding-bottom:70px}
+  .hero-signup-mobile .btn{font-size:32px;padding:.3em 20px}
+  .welcome .row{padding:0}
+  .welcome h1{font-size:24px}
+  .about-intro{padding:0}
+  .intro-text{text-align:center;line-height:2em}
+  .intro-text h2{font-size:20px}
+  .intro-video{order:-1;margin:0 0 30px!important}
+  .contact-block{padding-top:0}
+  .contact-title+p{margin-top:0}
+  .hours{width:100%;line-height:2em}
+  .big-phone{font-size:32px}
+  .rates h2{font-size:20px}
+  .rate-name{margin-bottom:0}
+  .rate-price{font-size:80px;margin-bottom:0}
+  .rate-price-note{margin-bottom:0}
+  .has-divider::before{height:10px;background-size:100% 10px}
+  .tour{padding-bottom:180px}
+  .tour-link{width:58%}
+  .contact-info{text-align:center}
+  .contact-logo{margin:0 auto}
+  .map iframe{height:492px}
+  .taf-hero{padding:40px 0}
+  .taf-hero h2{font-size:32px}
+  .taf-hero h3{font-size:18px;line-height:2em}
+  .taf-form-sec{padding:20px 0 80px}
+  .taf-form{max-width:90%}
+  .field input{font-size:18px}
+  .btn-form{font-size:24px;padding:5px 40px}
+  .btn-home{font-size:24px}
+}

@@ -1,0 +1,26 @@
+# Apache (GoDaddy cPanel hosting): clean URLs + redirects for retired WordPress URLs
+Options -MultiViews
+DirectoryIndex index.html
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} ^robbinsfitnesscenter\.com$ [NC]
+RewriteRule ^ https://www.robbinsfitnesscenter.com%{REQUEST_URI} [L,R=301]
+RewriteRule ^about/?$ / [L,R=301]
+RewriteRule ^contact/?$ / [L,R=301]
+RewriteRule ^blog/?$ / [L,R=301]
+RewriteRule ^create-your-website-with-blocks/?$ / [L,R=301]
+RewriteRule ^sample-page/?$ / [L,R=301]
+RewriteRule ^2021/03/hello-world/?$ / [L,R=301]
+RewriteRule ^category/uncategorized/?$ / [L,R=301]
+RewriteRule ^author/robbinswebaccess/?$ / [L,R=301]
+RewriteRule ^feed/?$ / [L,R=301]
+RewriteRule ^comments/feed/?$ / [L,R=301]
+ErrorDocument 404 /404.html
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/webp "access plus 1 year"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType text/css "access plus 1 month"
+ExpiresByType application/javascript "access plus 1 month"
+</IfModule>

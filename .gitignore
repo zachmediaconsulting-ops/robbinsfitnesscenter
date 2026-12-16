@@ -1,0 +1,7 @@
+raw/
+ref/
+preview/
+*.zip
+rebuild-vs-live-*.png
+__pycache__/
+.DS_Store

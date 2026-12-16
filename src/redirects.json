@@ -1,0 +1,12 @@
+[
+  ["/about/", "/"],
+  ["/contact/", "/"],
+  ["/blog/", "/"],
+  ["/create-your-website-with-blocks/", "/"],
+  ["/sample-page/", "/"],
+  ["/2021/03/hello-world/", "/"],
+  ["/category/uncategorized/", "/"],
+  ["/author/robbinswebaccess/", "/"],
+  ["/feed/", "/"],
+  ["/comments/feed/", "/"]
+]

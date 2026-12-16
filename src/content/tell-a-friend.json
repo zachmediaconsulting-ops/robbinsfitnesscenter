@@ -1,0 +1,27 @@
+{
+  "path": "/tell-a-friend/",
+  "body": "tell-a-friend.body.html",
+  "title": "Tell a friend | Robbins Loft Fitness",
+  "robots": "max-image-preview:large",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.robbinsfitnesscenter.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tell a friend",
+          "item": "https://www.robbinsfitnesscenter.com/tell-a-friend/"
+        }
+      ]
+    }
+  ],
+  "lastmod": "2022-09-12"
+}
