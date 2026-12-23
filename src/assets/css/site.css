@@ -73,7 +73,7 @@ h1{font-size:27px}h2{font-size:23px}h3{font-size:19px}
 .js .reveal.in{opacity:1}
 
 /* ---------- Home: hero ---------- */
-.hero-signup{background-image:url(../img/robbins-fitness-center-owosso-mi-hero.webp);background-color:rgba(0,0,0,.04);padding:56px 0 64px}
+.hero-signup{background-image:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),url(../img/robbins-fitness-center-owosso-mi-hero.webp);background-color:rgba(0,0,0,.04);padding:56px 0 64px}
 .hero-signup .row{padding:0}
 .signup-title{width:52%;max-width:800px;margin:0 auto}
 .hero-steps{list-style:none;margin:18px auto 0;padding:0;display:flex;flex-direction:column;align-items:center;gap:10px}

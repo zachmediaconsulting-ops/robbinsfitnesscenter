@@ -3,8 +3,11 @@
 
 src/content/*.json + *.body.html + shared partials  ->  dist/ (production) and preview/ (artifact only).
 """
-import json, os, re, shutil, html
+import json, os, re, shutil, html, hashlib
 from pathlib import Path
+
+def ASSET_V(rel):
+    return hashlib.md5((Path(__file__).parent/'src/assets'/rel).read_bytes()).hexdigest()[:8]
 
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
@@ -87,7 +90,7 @@ def head(page):
              '<link rel="apple-touch-icon" href="/assets/img/favicon-180.png">',
              '<link rel="preload" href="/assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>',
              '<link rel="preload" href="/assets/fonts/prata-400.woff2" as="font" type="font/woff2" crossorigin>',
-             '<link rel="stylesheet" href="/assets/css/site.css">',
+             '<link rel="stylesheet" href="/assets/css/site.css?v=' + ASSET_V('css/site.css') + '">',
              '<script>document.documentElement.className+=" js"</script>']
     for ld in page.get("jsonld", []):
         meta.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>')
@@ -110,7 +113,7 @@ def render(page):
 {body}
 </main>
 {FOOTER}
-<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/site.js?v={ASSET_V('js/site.js')}" defer></script>
 {extra}
 </body>
 </html>
