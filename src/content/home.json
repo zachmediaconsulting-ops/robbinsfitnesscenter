@@ -74,6 +74,20 @@
       "makesOffer": [
         {
           "@type": "Offer",
+          "name": "Holiday $25 Deal (no sign-up fees, $25 down, $25/mo)",
+          "price": "25",
+          "priceCurrency": "USD",
+          "url": "https://secure.peakpayment.com/3270/join/?p=1668"
+        },
+        {
+          "@type": "Offer",
+          "name": "Holiday Paid in Full (1 year, no sign-up or maintenance fees)",
+          "price": "299",
+          "priceCurrency": "USD",
+          "url": "https://secure.peakpayment.com/3270/join/?p=1669"
+        },
+        {
+          "@type": "Offer",
           "name": "Month to Month",
           "price": "35",
           "priceCurrency": "USD",
