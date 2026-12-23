@@ -81,7 +81,7 @@ h1{font-size:27px}h2{font-size:23px}h3{font-size:19px}
 .hero-steps{list-style:none;margin:0 auto;padding:0;display:flex;flex-direction:column;align-items:center;gap:10px}
 .hero-steps li{display:flex;align-items:center;gap:12px;color:var(--black);font-family:var(--font-head);font-weight:700;font-style:italic;letter-spacing:.5px;font-size:20px;line-height:1.4;width:300px;max-width:100%}
 .step-num{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--black);color:#fff;font-family:var(--font-body);font-style:normal;font-weight:900;font-size:19px;line-height:1}
-.hero-cta-title{text-align:center;font-size:34px;padding-bottom:24px}
+.hero-cta-title{text-align:center;font-size:44px;line-height:1.3;font-weight:700;-webkit-text-stroke:1.1px currentColor;padding-bottom:22px}
 .hero-intro{color:var(--black);text-align:center;font-family:var(--font-head);font-size:18px;line-height:1.8em;letter-spacing:.5px;max-width:760px;margin:0 auto 26px}
 .btn-red{background:#d40000;color:#fff}
 .btn-red:hover{background:#b00000}
@@ -211,7 +211,7 @@ h1{font-size:27px}h2{font-size:23px}h3{font-size:19px}
   .hide-phone{display:none}
   .show-phone{display:block}
   .hero-signup{background-image:linear-gradient(to bottom,rgba(0,0,0,.2) 0%,rgba(0,0,0,.55) 50%,rgba(0,0,0,.85) 100%),url(../img/robbins-fitness-center-owosso-mi-hero-800.webp);background-color:#000;padding:36px 0 0}
-  .hero-cta-title{font-size:26px;padding-bottom:18px}
+  .hero-cta-title{font-size:32px;-webkit-text-stroke:.8px currentColor;padding-bottom:16px}
   .hero-intro{font-size:16px}
   .signup-title{width:100%}
   .hero-steps{align-items:flex-start;width:max-content;max-width:100%}
