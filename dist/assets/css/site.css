@@ -76,7 +76,7 @@ h1{font-size:27px}h2{font-size:23px}h3{font-size:19px}
 .hero-signup{background-image:linear-gradient(to bottom,rgba(0,0,0,.1) 0%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.8) 100%),url(../img/robbins-fitness-center-owosso-mi-hero.webp);background-color:rgba(0,0,0,.04);padding:70px 0}
 .hero-signup .row{padding:0}
 .signup-title{width:100%;max-width:1200px;margin:0 auto}
-.hero-cta{background:#fff;padding:44px 0 52px}
+.hero-cta{background:#fff;padding:60px 0}
 .hero-cta .row{padding:0;width:94%;max-width:1300px}
 .hero-steps{list-style:none;margin:0 auto;padding:0;display:flex;flex-direction:column;align-items:center;gap:10px}
 .hero-steps li{display:flex;align-items:center;gap:12px;color:var(--black);font-family:var(--font-head);font-weight:700;font-style:italic;letter-spacing:.5px;font-size:20px;line-height:1.4;width:300px;max-width:100%}
@@ -219,7 +219,7 @@ h1{font-size:27px}h2{font-size:23px}h3{font-size:19px}
   .step-num{width:34px;height:34px;font-size:16px}
   .hero-cta .btn-xl{font-size:20px;padding:.45em 32px}
   .hero-signup .row{padding-bottom:40px}
-  .hero-cta{padding:32px 0 40px}
+  .hero-cta{padding:60px 0}
   .welcome .row{padding:0}
   .welcome h1{font-size:24px}
   .about-intro{padding:0}
