@@ -99,13 +99,6 @@
           "price": "25",
           "priceCurrency": "USD",
           "url": "https://secure.peakpayment.com/3270/join/?p=573"
-        },
-        {
-          "@type": "Offer",
-          "name": "Couples",
-          "price": "50",
-          "priceCurrency": "USD",
-          "url": "https://secure.peakpayment.com/3270/join/?p=581"
         }
       ]
     },
