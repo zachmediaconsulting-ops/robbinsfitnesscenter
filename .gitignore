@@ -5,3 +5,4 @@ preview/
 rebuild-vs-live-*.png
 __pycache__/
 .DS_Store
+dns-backup-before-cutover.json
