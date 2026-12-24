@@ -108,7 +108,7 @@ h1{font-size:27px}h2{font-size:23px}h3{font-size:19px}
 .big-phone{font-size:62px;font-weight:600;text-align:center;margin-top:0!important}
 
 /* ---------- Home: rates ---------- */
-.rates{background:var(--black);padding:37px 0 90px;margin-top:41px}
+.rates{background:var(--black);padding:37px 0 90px}
 .rates>.row:first-child{padding-top:32px;margin-top:20px}
 .rates h2{font-size:28px;color:#fff;line-height:2em;text-align:center}
 .rates-pair,.rates .row-50{padding-top:0}
